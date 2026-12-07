@@ -1,85 +1,80 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,35:101827,70:17152B,100:050505&height=220&section=header&text=NEX%20TECHNOLOGY&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=FULL-STACK%20DEVELOPER%20%20%7C%20%20API%20ENGINEER&descSize=13&descAlignY=60&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:030407,30:101827,65:252044,100:030407&text=NEX%20TECHNOLOGY&fontSize=49&fontColor=FFFFFF&fontAlignY=39&desc=FULL-STACK%20DEVELOPER%20%7C%20API%20ENGINEER&descSize=14&descAlignY=59&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9BBEFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space.;I+build+things+that+make+a+difference.;Full-Stack+Developer.;API+Engineer+%7C+Problem+Solver." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=9BBEFF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space.;Building+the+future+with+code.;Full-Stack+Developer.;API+Engineer+%7C+Problem+Solver.;Code.+Create.+Innovate." />
 
 <br/><br/>
 
 <a href="https://github.com/Nex-technology7">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE-FFFFFF?style=for-the-badge&logo=github&logoColor=000000&labelColor=FFFFFF" />
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-111318?style=for-the-badge&logo=github&logoColor=white" />
 </a>
+
 <a href="https://whatsapp.com/channel/0029VbDzBROGk1FsqKnF5D3T">
-<img src="https://img.shields.io/badge/WHATSAPP-CHANNEL-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/WhatsApp-Join_My_Channel-128C7E?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Nex-technology7&style=flat-square&color=303B55&label=PROFILE+VISITORS" />
+<img src="https://komarev.com/ghpvc/?username=Nex-technology7&style=for-the-badge&color=252044&label=PROFILE+VIEWS" />
 
 </div>
-
-<br/>
-
-<div align="center">
-
-# ◈ THE DEVELOPER
-
-### Engineering ideas into digital reality.
-
-I'm **Nex Technology**, a Full-Stack Developer passionate about creating modern applications, powerful APIs, intelligent automation systems and innovative digital products.
-
-I enjoy exploring technologies, solving challenging problems and transforming ideas into functional software.
-
-</div>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ WHAT I BUILD
-
-- Full-Stack Applications
-- REST APIs & Integrations
-- Web Scrapers
-- Automation Systems
-- Backend Services
-- AI-powered Applications
-- Developer Tools
-- Cloud Solutions
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ MY APPROACH
-
-- Clean Architecture
-- Scalable Systems
-- Modern UI/UX
-- Performance Optimization
-- Secure Development
-- Continuous Learning
-- Creative Problem Solving
-- Open Source
-
-</td>
-</tr>
-</table>
-
-<br/>
 
 ---
 
 <div align="center">
 
-# ◈ TECHNOLOGY UNIVERSE
+## ◈ ABOUT ME
 
-*Tools, languages and technologies I work with.*
+### Engineering ideas into digital reality.
+
+I'm **Nex Technology**, a Full-Stack Developer and technology enthusiast passionate about building modern applications, powerful APIs, automation systems and innovative digital products.
+
+I enjoy exploring new technologies, solving complex problems and transforming ideas into functional, scalable software.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ WHAT I DO
+
+- Full-Stack Development
+- REST API Development
+- Web Scraping & Automation
+- Backend Engineering
+- Database Architecture
+- AI Application Integration
+- Cloud Deployment
+- Software Development
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ CURRENT FOCUS
+
+- Building innovative applications
+- Developing powerful APIs
+- Exploring new technologies
+- Creating automation tools
+- Improving software architecture
+- Building scalable systems
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ◈ TECHNOLOGY UNIVERSE
+
+*Technologies and tools I work with.*
 
 </div>
 
@@ -91,7 +86,7 @@ I enjoy exploring technologies, solving challenging problems and transforming id
 
 </div>
 
-### ⟡ Frontend Engineering
+### ⟡ Frontend Development
 
 <div align="center">
 
@@ -99,7 +94,7 @@ I enjoy exploring technologies, solving challenging problems and transforming id
 
 </div>
 
-### ⟡ Backend Engineering
+### ⟡ Backend Development
 
 <div align="center">
 
@@ -107,7 +102,7 @@ I enjoy exploring technologies, solving challenging problems and transforming id
 
 </div>
 
-### ⟡ Databases & Infrastructure
+### ⟡ Databases & Cloud
 
 <div align="center">
 
@@ -115,23 +110,21 @@ I enjoy exploring technologies, solving challenging problems and transforming id
 
 </div>
 
-### ⟡ Developer Ecosystem
+### ⟡ Developer Tools
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,vercel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,vercel,render&theme=dark" />
 
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-# ◈ SELECTED PROJECTS
+## ◈ FEATURED PROJECTS
 
-*Things I'm building and experimenting with.*
+*Building tools, platforms and digital experiences.*
 
 </div>
 
@@ -144,7 +137,7 @@ I enjoy exploring technologies, solving challenging problems and transforming id
 Movie API platform and streaming-related integrations.
 
 <a href="https://github.com/Nex-technology7/Nex-movie-API-Beta-">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181818?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-181818?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -152,10 +145,10 @@ Movie API platform and streaming-related integrations.
 
 ### ⚡ Nex Technology API
 
-A multi-category API platform for developers.
+Multi-category API platform for developers.
 
 <a href="https://github.com/Nex-technology7/Nex-technology-api">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-181818?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-181818?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -168,7 +161,7 @@ A multi-category API platform for developers.
 Telegram scraping and automation project.
 
 <a href="https://github.com/Nex-technology7">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-181818?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-181818?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -179,30 +172,28 @@ Telegram scraping and automation project.
 Bot hosting, deployment and management platform.
 
 <a href="https://github.com/Nex-technology7">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECTS-181818?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-181818?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 </tr>
 </table>
 
-<br/>
-
 ---
 
 <div align="center">
 
-# ◈ GITHUB INSIGHTS
+## ◈ GITHUB ANALYTICS
 
 *My development activity and open-source journey.*
 
 <br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Nex-technology7&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9BBEFF&text_color=C0C8D8&icon_color=9BBEFF&rank_icon=github&include_all_commits=true" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=Nex-technology7&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=9BBEFF&text_color=C0C8D8&icon_color=9BBEFF" />
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nex-technology7&layout=compact&hide_border=true&bg_color=0D1117&title_color=9BBEFF&text_color=C0C8D8&langs_count=10" />
+<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nex-technology7&layout=compact&langs_count=10&hide_border=true&bg_color=0D1117&title_color=9BBEFF&text_color=C0C8D8" />
 
 <br/><br/>
 
@@ -210,63 +201,59 @@ Bot hosting, deployment and management platform.
 
 </div>
 
-<br/>
-
 ---
 
 <div align="center">
 
-# ◈ CONTRIBUTION MATRIX
+## ◈ CONTRIBUTION MATRIX
 
 *Every contribution is another step forward.*
 
-<img width="100%" src="https://raw.githubusercontent.com/Nex-technology7/Nex-technology7/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution animation" />
+<img
+src="https://raw.githubusercontent.com/Nex-technology7/Nex-technology7/output/github-contribution-grid-snake-dark.svg"
+width="100%"
+alt="Nex Technology GitHub Contribution Snake"
+/>
 
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-# ◈ LET'S CONNECT
+## ◈ CONNECT WITH NEX
 
-*Have an idea, project or opportunity? Let's talk.*
+### Let's build something extraordinary together.
 
 <br/>
 
 <a href="https://github.com/Nex-technology7">
-<img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181818?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.tiktok.com/@.x32952">
+<img src="https://img.shields.io/badge/TikTok-Follow_Me-181818?style=for-the-badge&logo=tiktok&logoColor=white" />
 </a>
 
 <a href="https://whatsapp.com/channel/0029VbDzBROGk1FsqKnF5D3T">
-<img src="https://img.shields.io/badge/WhatsApp_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<img src="https://img.shields.io/badge/WhatsApp_Channel-Join_Channel-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
-<!-- Replace these placeholders with your actual links before enabling them.
-
-<a href="YOUR_TIKTOK_URL">
-<img src="https://img.shields.io/badge/TikTok-181818?style=for-the-badge&logo=tiktok&logoColor=white" />
+<a href="https://wa.me/2347065977593">
+<img src="https://img.shields.io/badge/WhatsApp_Contact-Message_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
-<a href="YOUR_WHATSAPP_CONTACT">
-<img src="https://img.shields.io/badge/WhatsApp_Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+<a href="https://t.me/Nexarion86">
+<img src="https://img.shields.io/badge/Telegram-Contact_Me-229ED9?style=for-the-badge&logo=telegram&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="mailto:nexcloud7@outlook.com">
+<img src="https://img.shields.io/badge/Email-Send_Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<a href="YOUR_WEBSITE">
-<img src="https://img.shields.io/badge/Website-181818?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-
--->
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:17152B,100:050505&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030407,40:17152B,75:101827,100:030407&height=130&section=footer" width="100%" />
 
 ### NEX TECHNOLOGY
 
