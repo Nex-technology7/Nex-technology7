@@ -3,9 +3,9 @@
 <img src="https://img.shields.io/badge/MINDSET-Always%20Building-312E81?style=for-the-badge" /><br/><br/>
 
 <a href="https://github.com/Nex-technology7">GitHub</a>
-  ◆  
+&nbsp; ◆ &nbsp;
 <a href="https://www.tiktok.com/@.x32952">TikTok</a>
-  ◆  
+&nbsp; ◆ &nbsp;
 <a href="https://t.me/Nexarion86">Telegram</a>
 
 </div>---
