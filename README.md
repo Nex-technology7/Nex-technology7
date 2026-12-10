@@ -2,11 +2,15 @@
 <img src="https://img.shields.io/badge/FOCUS-Digital%20Innovation-0E7490?style=for-the-badge" />
 <img src="https://img.shields.io/badge/MINDSET-Always%20Building-312E81?style=for-the-badge" /><br/><br/>
 
-<a href="https://github.com/Nex-technology7">GitHub</a>
-&nbsp; ◆ &nbsp;
-<a href="https://www.tiktok.com/@.x32952">TikTok</a>
-&nbsp; ◆ &nbsp;
-<a href="https://t.me/Nexarion86">Telegram</a>
+<a href="https://github.com/Nex-technology7">
+<img src="https://img.shields.io/badge/-GitHub-050816?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.tiktok.com/@.x32952">
+<img src="https://img.shields.io/badge/-TikTok-050816?style=for-the-badge&logo=tiktok&logoColor=white" />
+</a>
+<a href="https://t.me/Nexarion86">
+<img src="https://img.shields.io/badge/-Telegram-050816?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+</a>
 
 </div>---
 
