@@ -109,14 +109,29 @@ I enjoy transforming ideas into practical, scalable technology with a strong foc
   <img src="./assets/hexagon-edge.svg" width="100%" alt="Gold hexagon divider">
 </p>
 
+
 ## ◈ FEATURED PROJECTS
 
-| PROJECT | DESCRIPTION | LINK |
-|:---|:---|:---|
-| **Nex Movie API** | Movie API and developer platform | [View Project](https://github.com/Nex-technology7/Nex-movie-API-Beta-) |
-| **Nex Technology API** | Multi-category API platform | [View Project](https://github.com/Nex-technology7/Nex-technology-api) |
-| **Nex Scraper** | Web scraping and automation projects | [Repositories](https://github.com/Nex-technology7?tab=repositories) |
-| **Nex BotHost** | Bot hosting and automation platform | [Repositories](https://github.com/Nex-technology7?tab=repositories) |
+<p align="center">
+
+  <a href="https://github.com/Nex-technology7/Nex-movie-API-Beta-">
+    <img src="https://img.shields.io/badge/EXPLORE-NEX_MOVIE_API-D6BD83?style=for-the-badge&logo=github&logoColor=111111" alt="Explore Nex Movie API">
+  </a>
+
+  <a href="https://github.com/Nex-technology7/Nex-technology-api">
+    <img src="https://img.shields.io/badge/EXPLORE-NEX_TECHNOLOGY_API-D6BD83?style=for-the-badge&logo=github&logoColor=111111" alt="Explore Nex Technology API">
+  </a>
+
+  <a href="https://github.com/Nex-technology7?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-NEX_SCRAPER-D6BD83?style=for-the-badge&logo=github&logoColor=111111" alt="Explore Nex Scraper repositories">
+  </a>
+
+  <a href="https://github.com/Nex-technology7?tab=repositories">
+    <img src="https://img.shields.io/badge/EXPLORE-NEX_BOTHOST-D6BD83?style=for-the-badge&logo=github&logoColor=111111" alt="Explore Nex BotHost repositories">
+  </a>
+
+</p>
+
 
 ## ◈ GITHUB INTELLIGENCE
 
@@ -143,7 +158,11 @@ I enjoy transforming ideas into practical, scalable technology with a strong foc
 ## ◈ COMMIT & CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nex-technology7&bg_color=080808&color=D6BD83&line=B99A5C&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub activity graph">
+  <img
+    src="https://gitshine.com/graph?username=Nex-technology7&bg_color=080808&color=D6BD83&line=B99A5C&point=FFFFFF&area=true&hide_border=true"
+    width="100%"
+    alt="NEX TECHNOLOGY GitHub activity graph"
+  >
 </p>
 
 ### CONTRIBUTION MATRIX
