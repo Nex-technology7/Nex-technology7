@@ -1,33 +1,29 @@
 
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
   <defs>
-    <linearGradient id="fade" x1="0" x2="1">
-      <stop offset="0" stop-color="#D6BD83" stop-opacity=".9"/>
-      <stop offset=".28" stop-color="#B99A5C" stop-opacity=".3"/>
-      <stop offset=".5" stop-color="#B99A5C" stop-opacity="0"/>
-      <stop offset=".72" stop-color="#B99A5C" stop-opacity=".3"/>
-      <stop offset="1" stop-color="#D6BD83" stop-opacity=".9"/>
-    </linearGradient>
     <pattern id="hex" width="52" height="90" patternUnits="userSpaceOnUse">
-      <path d="M13 1 L39 1 L52 23 L39 45 L13 45 L0 23 Z
-               M13 46 L39 46 L52 68 L39 90 L13 90 L0 68 Z"
+      <path d="M13 1H39L52 23 39 45H13L0 23Z M13 46H39L52 68 39 90H13L0 68Z"
             fill="none" stroke="#B99A5C" stroke-width="1"/>
     </pattern>
-    <linearGradient id="edgeFade">
-      <stop offset="0" stop-color="white"/>
-      <stop offset=".24" stop-color="white" stop-opacity=".6"/>
+    <linearGradient id="fade">
+      <stop offset="0" stop-color="white" stop-opacity="1"/>
+      <stop offset=".25" stop-color="white" stop-opacity=".7"/>
       <stop offset=".5" stop-color="white" stop-opacity="0"/>
-      <stop offset=".76" stop-color="white" stop-opacity=".6"/>
-      <stop offset="1" stop-color="white"/>
+      <stop offset=".75" stop-color="white" stop-opacity=".7"/>
+      <stop offset="1" stop-color="white" stop-opacity="1"/>
     </linearGradient>
-    <mask id="edgeMask">
-      <rect width="1200" height="170" fill="url(#edgeFade)"/>
+    <mask id="mask">
+      <rect width="1200" height="170" fill="url(#fade)"/>
     </mask>
+    <linearGradient id="line">
+      <stop offset="0" stop-color="#D6BD83"/>
+      <stop offset=".5" stop-color="#80652F" stop-opacity="0"/>
+      <stop offset="1" stop-color="#D6BD83"/>
+    </linearGradient>
   </defs>
 
-  <rect width="1200" height="170" fill="url(#hex)" mask="url(#edgeMask)" opacity=".8"/>
-  <path d="M0 169 H1200" stroke="url(#fade)" stroke-width="1"/>
-  <path d="M0 8 H1200" stroke="url(#fade)" stroke-width=".5" opacity=".5"/>
+  <rect width="1200" height="170" fill="url(#hex)" mask="url(#mask)" opacity=".85"/>
+  <path d="M0 169H1200" stroke="url(#line)" stroke-width="1"/>
 
   <g fill="#D6BD83">
     <circle cx="25" cy="23" r="2"/>
