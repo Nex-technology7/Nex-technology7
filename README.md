@@ -1,157 +1,170 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,35:111B3D,70:312E81,100:0891B2&text=NEX%20TECHNOLOGY&fontColor=FFFFFF&fontSize=50&fontAlignY=38&desc=Engineering%20Digital%20Experiences&descAlignY=58&descSize=16&animation=fadeIn" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+the+next+generation+of+digital+tools.;Turning+ideas+into+real+products.;APIs+%7C+Web+Applications+%7C+Automation;Innovate.+Build.+Deploy.+Repeat." /><br/><img src="https://img.shields.io/badge/DEVELOPER-Independent-111827?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/FOCUS-Digital%20Innovation-0E7490?style=for-the-badge" />
-<img src="https://img.shields.io/badge/MINDSET-Always%20Building-312E81?style=for-the-badge" /><br/><br/>
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050505,45:17130C,75:594727,100:C9A96E&fontColor=F5EAD0&text=NEX%20TECHNOLOGY&fontSize=48&fontAlignY=38&desc=ENGINEERING%20THE%20DIGITAL%20FUTURE&descAlignY=60&descSize=13&animation=fadeIn" /><br/><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=800&color=D6BD83&center=true&vCenter=true&width=650&lines=Building+digital+experiences.;Engineering+APIs+and+developer+tools.;Creating+systems+that+make+an+impact.;Innovate.+Build.+Deploy.+Repeat." /><br/><br/>
 
-<a href="https://github.com/Nex-technology7">
-<img src="https://img.shields.io/badge/-GitHub-050816?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.tiktok.com/@.x32952">
-<img src="https://img.shields.io/badge/-TikTok-050816?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
-<a href="https://t.me/Nexarion86">
-<img src="https://img.shields.io/badge/-Telegram-050816?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
-</a>
+<img src="https://img.shields.io/badge/INDEPENDENT-DEVELOPER-C9A96E?style=for-the-badge&labelColor=101010" />
+<img src="https://img.shields.io/badge/FOCUS-TECHNOLOGY-D6BD83?style=for-the-badge&labelColor=101010" />
+<img src="https://komarev.com/ghpvc/?username=Nex-technology7&style=for-the-badge&color=8C744A&label=PROFILE+VIEWS" /><br/><br/>
+
+<a href="https://github.com/Nex-technology7"><img src="https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=E8D7B0" /></a>
+<a href="https://www.tiktok.com/@.x32952"><img src="https://img.shields.io/badge/TikTok-101010?style=for-the-badge&logo=tiktok&logoColor=E8D7B0" /></a>
+<a href="https://t.me/Nexarion86"><img src="https://img.shields.io/badge/Telegram-101010?style=for-the-badge&logo=telegram&logoColor=D6BD83" /></a>
 
 </div>---
 
-<div align="center">◈ DIGITAL INNOVATION STARTS HERE
+<div align="center">◈ 01 — THE DEVELOPER
 
-Ideas are everywhere. Building them into reality is what matters.
+Technology is more than code. It's the art of turning ideas into reality.
 
 </div><table>
 <tr>
-<td width="58%" valign="top">◈ ABOUT NEX
+<td width="60%" valign="top">ABOUT NEX
 
-I'm passionate about transforming ideas into practical digital products.
+I'm passionate about building useful digital products, developer tools, APIs, automation systems and modern web applications.
 
-I build APIs, web applications, developer tools, automation systems, and cloud-based platforms.
+I enjoy solving technical challenges, exploring new technologies and transforming ideas into practical software.
 
-My focus is on creating technology that is functional, scalable, accessible, and thoughtfully designed.
+My goal is to create products that are functional, scalable and thoughtfully designed.
 
 </td>
-<td width="42%" valign="top">◈ DEVELOPMENT FOCUS
+<td width="40%" valign="top">CORE FOCUS
 
 - Full-stack development
 - API engineering
 - Backend architecture
 - Cloud infrastructure
-- Automation & integrations
+- Automation
 - Developer platforms
-- Product design
+- Product engineering
 
 </td>
 </tr>
-</table><div align="center"><img src="https://img.shields.io/badge/BUILD-Create%20with%20purpose-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/IMPROVE-Refine%20every%20detail-111827?style=flat-square" />
-<img src="https://img.shields.io/badge/INNOVATE-Think%20beyond%20limits-111827?style=flat-square" /></div>---
+</table><div align="center"><img src="https://img.shields.io/badge/01-BUILD-C9A96E?style=flat-square&labelColor=101010" />
+<img src="https://img.shields.io/badge/02-INNOVATE-C9A96E?style=flat-square&labelColor=101010" />
+<img src="https://img.shields.io/badge/03-IMPROVE-C9A96E?style=flat-square&labelColor=101010" />
+<img src="https://img.shields.io/badge/04-DEPLOY-C9A96E?style=flat-square&labelColor=101010" /></div>---
 
-◈ TECHNOLOGY ECOSYSTEM
+◈ 02 — TECHNOLOGY ARSENAL
 
 <div align="center"><table>
 <tr>
-<td align="center" width="50%">LANGUAGES
+<td width="50%" align="center">LANGUAGES
 
 <img src="https://skillicons.dev/icons?i=js,ts,python,php,html,css,bash&theme=dark" /></td>
-<td align="center" width="50%">FRONTEND
+<td width="50%" align="center">FRONTEND
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,bootstrap,sass&theme=dark" /></td>
 </tr>
 <tr>
-<td align="center" width="50%">BACKEND
+<td width="50%" align="center">BACKEND
 
 <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,laravel,django&theme=dark" /></td>
-<td align="center" width="50%">DATABASES & CLOUD
+<td width="50%" align="center">DATABASES & CLOUD
 
 <img src="https://skillicons.dev/icons?i=supabase,postgres,mysql,mongodb,sqlite,redis,firebase,cloudflare&theme=dark" /></td>
 </tr>
-</table>TOOLS & DEPLOYMENT
+</table>DEVELOPMENT TOOLS
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,linux,postman,vercel,render&theme=dark" /></div>---
 
-<div align="center">◈ SELECTED PROJECTS
+◈ 03 — PROJECT PORTFOLIO
 
-Building tools and platforms for the modern digital world.
+<div align="center"><sub>SELECTED PROJECTS FROM THE NEX TECHNOLOGY ECOSYSTEM</sub>
 
 </div><table>
 <tr>
-<td width="50%" valign="top"><div align="center">🎬 NEX MOVIE API
+<td width="50%" valign="top">001 / NEX MOVIE API
 
-<img src="https://img.shields.io/badge/API-MOVIE%20PLATFORM-312E81?style=for-the-badge&logo=themoviedatabase&logoColor=white" /></div>A movie-focused API project built to provide programmatic access to movie-related functionality.
+<img src="https://img.shields.io/badge/MOVIE%20PLATFORM-C9A96E?style=flat-square&labelColor=101010" />A movie-focused API platform designed to provide programmatic access to movie-related functionality.
 
-<div align="center"><a href="https://github.com/Nex-technology7/Nex-movie-API-Beta-">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" />
-</a></div></td>
-<td width="50%" valign="top"><div align="center">⚡ NEX TECHNOLOGY API
+Focus: API engineering · Movie data
 
-<img src="https://img.shields.io/badge/API-DEVELOPER%20TOOLS-0E7490?style=for-the-badge&logo=fastapi&logoColor=white" /></div>A developer API platform bringing tools and integrations together through a unified API experience.
+<a href="https://github.com/Nex-technology7/Nex-movie-API-Beta-"><img src="https://img.shields.io/badge/VIEW%20PROJECT-D6BD83?style=for-the-badge&logo=github&logoColor=101010&labelColor=101010" /></a>
 
-<div align="center"><a href="https://github.com/Nex-technology7/Nex-technology-api">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white" />
-</a></div></td>
+</td>
+<td width="50%" valign="top">002 / NEX TECHNOLOGY API
+
+<img src="https://img.shields.io/badge/DEVELOPER%20PLATFORM-C9A96E?style=flat-square&labelColor=101010" />A unified developer API ecosystem bringing multiple tools and integrations together.
+
+Focus: Backend · API services
+
+<a href="https://github.com/Nex-technology7/Nex-technology-api"><img src="https://img.shields.io/badge/VIEW%20PROJECT-D6BD83?style=for-the-badge&logo=github&logoColor=101010&labelColor=101010" /></a>
+
+</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><div align="center">🤖 NEX SCRAPER
+<td width="50%" valign="top">003 / NEX SCRAPER
 
-<img src="https://img.shields.io/badge/AUTOMATION-DATA%20TOOLS-312E81?style=for-the-badge&logo=telegram&logoColor=white" /></div>A scraping-focused project exploring automated data collection and Telegram-based workflows.
+<img src="https://img.shields.io/badge/AUTOMATION-C9A96E?style=flat-square&labelColor=101010" />A scraping-focused project exploring automated data collection and integrations.
 
-<div align="center"><a href="https://github.com/Nex-technology7?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORIES-0891B2?style=for-the-badge&logo=github&logoColor=white" />
-</a></div></td>
-<td width="50%" valign="top"><div align="center">☁️ NEX BOTHOST
+Focus: Automation · Data collection
 
-<img src="https://img.shields.io/badge/CLOUD-BOT%20HOSTING-0E7490?style=for-the-badge&logo=linux&logoColor=white" /></div>A bot-hosting platform concept for deploying and managing bots, applications, and background services.
+<a href="https://github.com/Nex-technology7?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-D6BD83?style=for-the-badge&logo=github&logoColor=101010&labelColor=101010" /></a>
 
-<div align="center"><a href="https://github.com/Nex-technology7?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20REPOSITORIES-0891B2?style=for-the-badge&logo=github&logoColor=white" />
-</a></div></td>
+</td>
+<td width="50%" valign="top">004 / NEX BOTHOST
+
+<img src="https://img.shields.io/badge/CLOUD%20PLATFORM-C9A96E?style=flat-square&labelColor=101010" />A bot-hosting platform concept for deploying and managing bots and background services.
+
+Focus: Cloud · Hosting · Deployment
+
+<a href="https://github.com/Nex-technology7?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20REPOSITORIES-D6BD83?style=for-the-badge&logo=github&logoColor=101010&labelColor=101010" /></a>
+
+</td>
 </tr>
 </table>---
 
-<div align="center">◈ GITHUB PERFORMANCE
+◈ 04 — LIVE GITHUB INTELLIGENCE
 
-Every contribution is part of the journey.
-
-<br/><a href="https://github.com/Nex-technology7">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nex-technology7&show_icons=true&hide_border=true&bg_color=050816&title_color=67E8F9&icon_color=818CF8&text_color=CBD5E1&ring_color=8B5CF6" />
-</a>
-<a href="https://github.com/Nex-technology7">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nex-technology7&layout=compact&hide_border=true&bg_color=050816&title_color=67E8F9&text_color=CBD5E1" />
-</a><br/><br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Nex-technology7&theme=transparent&hide_border=true&background=050816&ring=8B5CF6&fire=67E8F9&currStreakLabel=67E8F9&sideLabels=CBD5E1&dates=94A3B8" /></div>---
-
-<div align="center">◈ CONTRIBUTION MATRIX
-
-<img width="100%" src="https://raw.githubusercontent.com/Nex-technology7/Nex-technology7/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" /></div>---
-
-<div align="center">◈ LET'S CONNECT
-
-Have an idea, project, or opportunity? Let's talk.
-
-<br/><a href="https://github.com/Nex-technology7">
-<img src="https://img.shields.io/badge/GitHub-050816?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.tiktok.com/@.x32952">
-<img src="https://img.shields.io/badge/TikTok-050816?style=for-the-badge&logo=tiktok&logoColor=white" />
-</a>
-<a href="https://whatsapp.com/channel/0029VbDzBROGk1FsqKnF5D3T">
-<img src="https://img.shields.io/badge/WhatsApp%20Channel-050816?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
-</a><br/><a href="https://wa.me/2347065977593">
-<img src="https://img.shields.io/badge/WhatsApp%20Contact-050816?style=for-the-badge&logo=whatsapp&logoColor=25D366" />
-</a>
-<a href="https://t.me/Nexarion86">
-<img src="https://img.shields.io/badge/Telegram-050816?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
-</a>
-<a href="mailto:n3xtechnology7@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-050816?style=for-the-badge&logo=gmail&logoColor=EA4335" />
-</a><br/><br/>
-
-<img src="https://img.shields.io/badge/OPEN%20TO-Creative%20Collaboration-312E81?style=for-the-badge" /></div><div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:0891B2,50:312E81,100:050816" />NEX TECHNOLOGY
-
-Engineering ideas into digital reality.
-
-<sub>Designed with curiosity · Built with purpose · Powered by innovation</sub>
+<div align="center"><sub>PUBLIC GITHUB STATISTICS · AUTOMATICALLY REFRESHED BY EXTERNAL SERVICES</sub>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/©%202026-NEX%20TECHNOLOGY-111827?style=flat-square" /></div><!-- END OF NEX TECHNOLOGY README -->
+<a href="https://github.com/Nex-technology7">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Nex-technology7&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D0D0D&title_color=D6BD83&icon_color=C9A96E&text_color=E8E0D0&ring_color=C9A96E" />
+</a>
+<a href="https://github.com/Nex-technology7">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nex-technology7&layout=compact&langs_count=8&hide_border=true&bg_color=0D0D0D&title_color=D6BD83&text_color=E8E0D0" />
+</a><br/><br/>
+
+CONTRIBUTION STREAK
+
+<img width="90%" src="https://streak-stats.demolab.com?user=Nex-technology7&hide_border=true&background=0D0D0D&ring=C9A96E&fire=E8D7B0&currStreakLabel=D6BD83&sideLabels=D8C9A8&dates=8A8171&stroke=5C4930&currStreakNum=F5EAD0&sideNums=F5EAD0" /><br/>GITHUB ACHIEVEMENTS
+
+<img width="95%" src="https://github-profile-trophy.vercel.app/?username=Nex-technology7&theme=onestar&no-frame=true&no-bg=true&column=7&margin-w=5&margin-h=5" /></div>---
+
+◈ 05 — COMMIT & CONTRIBUTION ACTIVITY
+
+<div align="center"><sub>YOUR PUBLIC CONTRIBUTION HISTORY</sub>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nex-technology7&bg_color=0D0D0D&color=D8C9A8&line=C9A96E&point=F5EAD0&area=true&hide_border=true&custom_title=NEX%20TECHNOLOGY%20%E2%80%94%20COMMIT%20ACTIVITY" /><br/><br/>
+
+CONTRIBUTION MATRIX
+
+<img width="100%" src="https://raw.githubusercontent.com/Nex-technology7/Nex-technology7/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" /></div>---
+
+◈ 06 — CONNECT WITH NEX
+
+<div align="center"><sub>COLLABORATIONS · PROJECTS · TECHNOLOGY · CONVERSATIONS</sub>
+
+<br/><br/>
+
+<a href="https://github.com/Nex-technology7"><img src="https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=E8D7B0" /></a>
+<a href="https://www.tiktok.com/@.x32952"><img src="https://img.shields.io/badge/TikTok-101010?style=for-the-badge&logo=tiktok&logoColor=E8D7B0" /></a>
+<a href="https://whatsapp.com/channel/0029VbDzBROGk1FsqKnF5D3T"><img src="https://img.shields.io/badge/WhatsApp%20Channel-101010?style=for-the-badge&logo=whatsapp&logoColor=D6BD83" /></a>
+
+<br/><a href="https://wa.me/2347065977593"><img src="https://img.shields.io/badge/WhatsApp%20Contact-101010?style=for-the-badge&logo=whatsapp&logoColor=D6BD83" /></a>
+<a href="https://t.me/Nexarion86"><img src="https://img.shields.io/badge/Telegram-101010?style=for-the-badge&logo=telegram&logoColor=D6BD83" /></a>
+<a href="mailto:n3xtechnology7@gmail.com"><img src="https://img.shields.io/badge/Gmail-101010?style=for-the-badge&logo=gmail&logoColor=D6BD83" /></a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OPEN%20TO-CREATIVE%20COLLABORATIONS-C9A96E?style=for-the-badge&labelColor=101010" /></div>---
+
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:050505,45:17130C,75:594727,100:C9A96E" />NEX TECHNOLOGY
+
+ENGINEERED WITH PURPOSE. BUILT FOR THE FUTURE.
+
+<sub>© 2026 NEX TECHNOLOGY · ALL RIGHTS RESERVED</sub>
+
+</div>
