@@ -129,9 +129,16 @@ I enjoy transforming ideas into practical, scalable technology with a strong foc
   <img src="https://streak-stats.demolab.com?user=Nex-technology7&hide_border=true&background=080808&ring=D6BD83&fire=C9A45C&currStreakLabel=D6BD83&sideLabels=E5DCC8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B927F" alt="GitHub streak statistics">
 </p>
 
+## ◈ GITHUB TROPHIES
+
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Nex-technology7&theme=onestar&no-frame=true&no-bg=true&margin-w=5&column=6" alt="GitHub trophies">
+  <img
+    src="https://gitshine.com/trophy?username=Nex-technology7&theme=onestar&no-frame=true&no-bg=true&column=6"
+    width="100%"
+    alt="NEX TECHNOLOGY GitHub trophies"
+  >
 </p>
+
 
 ## ◈ COMMIT & CONTRIBUTION ACTIVITY
 
