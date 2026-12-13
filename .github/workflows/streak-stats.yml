@@ -1,0 +1,44 @@
+
+name: Update GitHub Streak Stats
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+  push:
+    paths:
+      - ".github/workflows/streak-stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  update-streak:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate streak image
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=Nex-technology7&hide_border=true&background=080808&ring=D6BD83&fire=C9A45C&currStreakLabel=D6BD83&sideLabels=E5DCC8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9B927F
+          path: profile/streak.svg
+
+      - name: Commit updated streak
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add profile/streak.svg
+
+          if git diff --cached --quiet; then
+            echo "No streak changes detected."
+            exit 0
+          fi
+
+          git commit -m "Update GitHub streak statistics"
+          git push
+          
